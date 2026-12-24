@@ -8,5 +8,5 @@ window.TX_CONFIG = {
  appId: "122422889674",
  /* معرّف نشر خادم المشاركة (AKfycb...) في حساب صاحب السجل. فارغ = المشاركة متوقفة. معرّف عام، والحماية في الخادم نفسه */
  trial: true,
- server: ""
+ server: "AKfycbxFFCOWf0v1lv2M-KBK-ldoxbb3r9IAnOqKcLUi34Vo89NlBO51N6BbHoK8az7Kh4_H"
 };
