@@ -7,5 +7,6 @@ window.TX_CONFIG = {
  apiKey: "AIzaSyAKQk4BbTC87UgneIRUFYYwDihL0BiJHkg",
  appId: "122422889674",
  /* معرّف نشر خادم المشاركة (AKfycb...) في حساب صاحب السجل. فارغ = المشاركة متوقفة. معرّف عام، والحماية في الخادم نفسه */
+ trial: true,
  server: ""
 };
