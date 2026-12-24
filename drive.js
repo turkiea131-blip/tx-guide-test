@@ -202,7 +202,7 @@ return{
  parse(v){const m=v.match(/\/d\/([\w-]{20,})/)||v.match(/[?&]id=([\w-]{20,})/)||v.match(/^([\w-]{20,})$/);return m&&m[1]},
  async signOut(){
   const t=TK;tokClear();ls.set('txt21-gsfail','0');GL=null;await Store.set({glink:null}).catch(()=>{});set('idle');
-  if(t&&navigator.onLine)fetch('https://oauth2.googleapis.com/revoke?token='+encodeURIComponent(t.t),{method:'POST',credentials:'omit'}).catch(()=>{});
+  if(false)fetch('https://oauth2.googleapis.com/revoke?token='+encodeURIComponent(t.t),{method:'POST',credentials:'omit'}).catch(()=>{});
  }
 };
 })();
